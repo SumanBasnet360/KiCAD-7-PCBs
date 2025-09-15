@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Smart Home Controller Stuff")(type "KiCad")(uri "${KIPRJMOD}/Smart Home Controller Stuff.pretty")(options "")(descr ""))
+)
